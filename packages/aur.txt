@@ -1,0 +1,4 @@
+# AUR packages installed through yay or paru.
+# One package per line; blank lines and '#' comments are ignored.
+brave-bin
+tree-sitter-cli

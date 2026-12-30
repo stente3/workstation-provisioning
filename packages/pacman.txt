@@ -1,0 +1,29 @@
+# Official Archcraft / Arch repository packages.
+# One package per line; blank lines and '#' comments are ignored.
+base-devel
+git
+xdg-desktop-portal-kde
+debugedit
+telegram-desktop
+vlc
+vlc-plugin-ffmpeg
+qbittorrent
+nvm
+rustup
+filezilla
+go
+anki
+obsidian
+neovim
+zathura
+zathura-pdf-mupdf
+zathura-djvu
+zathura-ps
+zathura-cb
+calc
+tree
+mpv
+fzf
+ripgrep
+fd
+flameshot
